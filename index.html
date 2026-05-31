@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portifólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./src/favicon.png"> 
+</head>
+<body>
+
+    <header>
+        <div class="lang-switch">
+            <a href="index.html" class="active">PT</a>
+            <a href="en.html">EN</a>
+        </div>
+        <div class="header-content">
+            <div class="profile-container">
+                <img src="./src/IMG_1609.JPG" alt="Foto de perfil" class="profile-pic">
+            </div>
+            
+            <div class="header-text">
+                <h1>Davi Brito Chagas</h1>
+                <p class="subtitle"><i class="fa-solid fa-microchip"></i> Graduando em Engenharia da Computação</p>
+                <p class="tech-stack">Desenvolvedor Full Stack</p>
+                
+                <div class="header-actions">
+                    <a href="#projetos" class="btn"><i class="fa-solid fa-code"></i> Ver Projetos</a>
+                    <a href="https://www.linkedin.com/in/davi-brito-chagas-3503b9351/" class="btn btn-outline" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="[Link do seu Instagram]" class="btn btn-outline" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Sou graduando em Engenharia da Computação pelo SENAI CIMATEC, movido pelo desafio de aplicar o conhecimento acadêmico na resolução de problemas 
+                práticos por meio da tecnologia. 
+                Minha formation tem construído uma base sólida e versátil, que une o desenvolvimento de software à 
+                compreensão de sistemas físicos e arquitetura de hardware. Atualmente, busco desafios no mercado 
+                onde eu possa colaborar com equipes de tecnologia, trazendo minha visão sistêmica e multidisciplinar
+                 para os projetos.</p>
+        </section>
+
+        <section id="experiencias">
+            <h2>Experiência e Liderança</h2>
+            
+            <div class="item-experiencia">
+                <h3>Vice-líder do Setor de Eventos e Workshops</h3>
+                <p class="instituicao"><strong>AWS Cloud Club SENAI CIMATEC</strong></p>
+                <p>Organização de eventos técnicos e workshops, fomentando a cultura de tecnologia e computação em nuvem dentro do ambiente acadêmico.</p>
+            </div>
+
+            <div class="item-experiencia">
+                <h3>Diretor Financeiro</h3>
+                <p class="instituicao"><strong>Clube de Programação</strong></p>
+                <p>Gestão de recursos e apoio no planejamento estratégico do clube, trabalhando em equipe para promover o aprendizado de programação entre os estudantes.</p>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Competências</h2>
+            <div class="habilidades-grid">
+                
+                <div class="habilidade-categoria">
+                    <h3>Hard Skills (Técnicas)</h3>
+                    <ul>
+                        <li>C</li>
+                        <li>Java</li>
+                        <li>Python 3</li>
+                        <li>HTML 5 e CSS 3</li>
+                        <li>Eletrônica Digital Básica</li>
+                    </ul>
+                </div>
+
+                <div class="habilidade-categoria">
+                    <h3>Soft Skills (Comportamentais)</h3>
+                    <ul>
+                        <li>Liderança e Gestão de pessoas</li>
+                        <li>Proatividade e Aprendizado Contínuo</li>
+                        <li>Resolução de Problemas</li>
+                        <li>Trabalho em Equipe</li>
+                    </ul>
+                </div>
+
+                <div class="habilidade-categoria">
+                    <h3>Idiomas</h3>
+                    <ul>
+                        <li>Inglês </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="certificacoes">
+            <h2>Certificações</h2>
+            <div class="certificacoes-grid">
+                
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Lógica de Programação</h3>
+                    <p class="instituicao">Alura</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Jornada Python</h3>
+                    <p class="instituicao">Hashtag Treinamentos</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Capacitação em Modelagem 3D</h3>
+                    <p class="instituicao">IEEE RAS</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i>HTML5 e CSS3 módulos 1 e 2</h3>
+                    <p class="instituicao">Curso em Vídeo</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Python mundo 1</h3>
+                    <p class="instituicao">Curso em Vídeo</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos em Destaque</h2>
+            <div class="projetos-grid">
+                
+                <div class="card">
+                    <h3><i class="fa-solid fa-gamepad" style="color: var(--primary); margin-right: 8px;"></i> Pato Burguer (Jogo em C)</h3>
+                    <p>Desenvolvimento de um jogo completo utilizando a linguagem C para a disciplina de Algoritmos e Estrutura de Dados. O projeto exigiu forte aplicação de lógica de programação, manipulação de variáveis e estruturação de código para garantir a fluidez da jogabilidade.</p>
+                    <a href="[Link do repositório no seu GitHub]" class="btn" target="_blank"><i class="fa-brands fa-github"></i> Ver Código no GitHub</a>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fa-solid fa-hospital-user" style="color: var(--primary); margin-right: 8px;"></i> Sistema de Clínica Médica (Java)</h3>
+                    <p>Sistema de gerenciamento construído em Java com foco em Programação Orientada a Objetos (POO). O sistema utiliza conceitos sólidos como encapsulamento, composição, herança e o uso de enums para modelar de forma eficiente as regras de negócio envolvendo pacientes, médicos e agendamento de consultas.</p>
+                    <a href="[Link do repositório no seu GitHub]" class="btn" target="_blank"><i class="fa-brands fa-github"></i> Ver Código no GitHub</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Estou aberto a oportunidades de estágio e novos desafios. Vamos conversar!</p>
+            <div class="contato-links">
+                <a href="mailto:dbr18777@gmail.com" class="btn"><i class="fa-solid fa-envelope"></i> Enviar E-mail</a>
+                <a href="https://www.linkedin.com/in/davi-brito-chagas-3503b9351/" class="btn btn-outline" target="_blank"><i class="fa-brands fa-linkedin"></i> Meu LinkedIn</a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>

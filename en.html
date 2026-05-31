@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./src/favicon.png"> 
+</head>
+<body>
+
+    <header>
+        <div class="lang-switch">
+            <a href="index.html">PT</a>
+            <a href="en.html" class="active">EN</a>
+        </div>
+        <div class="header-content">
+            <div class="profile-container">
+                <img src="./src/IMG_1609.JPG" alt="Profile Picture" class="profile-pic">
+            </div>
+            
+            <div class="header-text">
+                <h1>Davi Brito Chagas</h1>
+                <p class="subtitle"><i class="fa-solid fa-microchip"></i> Computer Engineering Undergraduate</p>
+                <p class="tech-stack">Full Stack Developer</p>
+                
+                <div class="header-actions">
+                    <a href="#projetos" class="btn"><i class="fa-solid fa-code"></i> View Projects</a>
+                    <a href="https://www.linkedin.com/in/davi-brito-chagas-3503b9351/" class="btn btn-outline" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="[Your Instagram Link]" class="btn btn-outline" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="sobre">
+            <h2>About Me</h2>
+            <p>I am a Computer Engineering undergraduate at SENAI CIMATEC, driven by the challenge of applying academic knowledge to solve practical problems through technology. My education has built a solid and versatile foundation, uniting software development with an understanding of physical systems and hardware architecture. Currently, I am seeking opportunities in the market where I can collaborate with tech teams, bringing my systemic and multidisciplinary vision to projects.</p>
+        </section>
+
+        <section id="experiencias">
+            <h2>Experience & Leadership</h2>
+            
+            <div class="item-experiencia">
+                <h3>Vice-Lead of Events and Workshops</h3>
+                <p class="instituicao"><strong>AWS Cloud Club SENAI CIMATEC</strong></p>
+                <p>Organizing technical events and workshops, fostering a culture of technology and cloud computing within the academic environment.</p>
+            </div>
+
+            <div class="item-experiencia">
+                <h3>Financial Director</h3>
+                <p class="instituicao"><strong>Programming Club</strong></p>
+                <p>Managing resources and supporting the club's strategic planning, working as a team to promote programming learning among students.</p>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Skills</h2>
+            <div class="habilidades-grid">
+                
+                <div class="habilidade-categoria">
+                    <h3>Hard Skills</h3>
+                    <ul>
+                        <li>C </li>
+                        <li>Java</li>
+                        <li>Python 3</li>
+                        <li>HTML 5 and CSS 3</li>
+                        <li>Basic Digital Electronics</li>
+                    </ul>
+                </div>
+
+                <div class="habilidade-categoria">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Leadership and People Management</li>
+                        <li>Proactivity and Continuous Learning</li>
+                        <li>Problem Solving</li>
+                        <li>Teamwork</li>
+                    </ul>
+                </div>
+
+                <div class="habilidade-categoria">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>English</li>
+                        <li>Portuguese (Native)</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+        
+        <section id="certificacoes">
+            <h2>Certifications</h2>
+            <div class="certificacoes-grid">
+                
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Programming Logic</h3>
+                    <p class="instituicao">Alura</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Python Journey</h3>
+                    <p class="instituicao">Hashtag Treinamentos</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> 3D Modeling Training</h3>
+                    <p class="instituicao">IEEE RAS</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> HTML5 and CSS3 (Modules 1 & 2)</h3>
+                    <p class="instituicao">Curso em Vídeo</p>
+                </div>
+
+                <div class="cert-card">
+                    <h3><i class="fa-solid fa-award" style="color: var(--primary); margin-right: 8px;"></i> Python (World 1)</h3>
+                    <p class="instituicao">Curso em Vídeo</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projetos">
+            <h2>Featured Projects</h2>
+            <div class="projetos-grid">
+                
+                <div class="card">
+                    <h3><i class="fa-solid fa-gamepad" style="color: var(--primary); margin-right: 8px;"></i> Pato Burguer (C Game)</h3>
+                    <p>Development of a complete game using the C language for the Algorithms and Data Structures course. The project required strong application of programming logic, variable manipulation, and code structuring to ensure smooth gameplay.</p>
+                    <a href="[Your GitHub Repository Link]" class="btn" target="_blank"><i class="fa-brands fa-github"></i> View Code on GitHub</a>
+                </div>
+
+                <div class="card">
+                    <h3><i class="fa-solid fa-hospital-user" style="color: var(--primary); margin-right: 8px;"></i> Medical Clinic System (Java)</h3>
+                    <p>Management system built in Java with a focus on Object-Oriented Programming (OOP). The system utilizes solid concepts such as encapsulation, composition, inheritance, and the use of enums to efficiently model business rules involving patients, doctors, and appointment scheduling.</p>
+                    <a href="[Your GitHub Repository Link]" class="btn" target="_blank"><i class="fa-brands fa-github"></i> View Code on GitHub</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contact</h2>
+            <p>I am open to internship opportunities and new challenges. Let's talk!</p>
+            <div class="contato-links">
+                <a href="mailto:dbr18777@gmail.com" class="btn"><i class="fa-solid fa-envelope"></i> Send Email</a>
+                <a href="https://www.linkedin.com/in/davi-brito-chagas-3503b9351/" class="btn btn-outline" target="_blank"><i class="fa-brands fa-linkedin"></i> My LinkedIn</a>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
